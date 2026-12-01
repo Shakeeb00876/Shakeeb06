@@ -86,6 +86,34 @@ A collection of C programs, lab exercises, and home assignments completed as par
 5. First Occurrence via Binary Search
 6. Count in Sorted Array
 
+DSA Lab 4 — Recursion & Elementary Sorting
+
+Topics: Recursion, factorial, sum of first n numbers, Fibonacci series, power calculation, bubble sort, selection sort, insertion sort, and swap comparison.
+
+Exercises:
+
+1. Factorial Using Recursion
+2. Sum of First N Numbers
+3. Fibonacci Series
+4. Power Using Recursion
+5. Bubble Sort — Print Every Pass
+6. Selection Sort
+7. Insertion Sort
+8. Which Sort Swaps Least? — Capstone
+
+DSA Lab 5 — Merge Sort, Quick Sort & Divide and Conquer
+
+Topics: Divide and conquer, merge sort, quick sort, partitioning, comparison counting, inversion counting, maximum subarray sum, and sorting performance analysis.
+
+Exercises:
+
+1. Merge Sort — Print Array After Every Merge
+2. Quick Sort with Last-Element Pivot
+3. Count Comparisons — Best vs Worst Input
+4. Count Inversions Using Merge Sort
+5. Maximum Subarray Sum — Kadane's Algorithm
+6. Capstone — Time the Sorts (Merge Sort vs Quick Sort)
+
 ## Repository Contents
 
 This repository contains the C source files for the home assignments and practical lab exercises listed above. Each folder groups the programs by assignment or lab.
